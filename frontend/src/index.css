@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #0b1120;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #27344f;
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3b4f75;
+  }
+}
+
+/* React Flow dark theme overrides */
+.react-flow__controls {
+  background: #0f172a !important;
+  border: 1px solid #1e293b !important;
+  border-radius: 0.75rem !important;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+.react-flow__controls-button {
+  background: #0f172a !important;
+  border-bottom: 1px solid #1e293b !important;
+  color: #cbd5e1 !important;
+  fill: #cbd5e1 !important;
+}
+
+.react-flow__controls-button:hover {
+  background: #1e293b !important;
+  color: #ffffff !important;
+}
+
+.react-flow__minimap {
+  background: #0b1120 !important;
+  border: 1px solid #1e293b !important;
+  border-radius: 0.75rem !important;
+}
+
+.react-flow__attribution {
+  display: none;
+}
+
+/* Prism.js code block refinement */
+pre[class*='language-'] {
+  margin: 0 !important;
+  background: transparent !important;
+  text-shadow: none !important;
+  font-family: 'JetBrains Mono', monospace !important;
+  font-size: 0.825rem !important;
+  line-height: 1.6 !important;
+}
+
+code[class*='language-'] {
+  background: transparent !important;
+  text-shadow: none !important;
+  font-family: 'JetBrains Mono', monospace !important;
+}
